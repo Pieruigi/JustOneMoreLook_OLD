@@ -9,9 +9,9 @@ namespace JOML
 
         private void Awake()
         {
-            var animator = GetComponent<Animator>();
+            
             //animator.StopPlayback();
-            animator.SetFloat("Offset", offset);
+            
             //animator.playbackTime = offset;
             //animator.StartPlayback();
         }
@@ -19,7 +19,8 @@ namespace JOML
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
-
+            var animator = GetComponent<Animator>();
+            animator.SetFloat("Offset", offset);
         }
 
         // Update is called once per frame
