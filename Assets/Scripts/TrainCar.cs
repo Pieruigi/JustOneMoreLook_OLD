@@ -11,8 +11,8 @@ namespace JOML
         {
             var animator = GetComponent<Animator>();
             //animator.StopPlayback();
-            //animator.SetFloat("Offset", offset);
-            animator.playbackTime = offset;
+            animator.SetFloat("Offset", offset);
+            //animator.playbackTime = offset;
             //animator.StartPlayback();
         }
 
